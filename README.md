@@ -175,4 +175,4 @@ Use the watchlist and alert history as a starting point for investigation, and t
 
 ## License
 
-MIT — see LICENSE (add one if publishing this to GitHub) or adapt as needed for your portfolio.
+MIT. See [LICENSE](LICENSE).
